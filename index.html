@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#0b1f3a">
+<title>NBC TG 26 — Notas Explicativas</title>
+<style>
+:root{--azul:#0b1f3a;--azul2:#173b6d;--laranja:#ef7d22;--amarelo:#ffd54a;--verde:#1f9d62;--vermelho:#d64545;--cinza:#eef3f8;--texto:#142033}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;padding:14px;display:flex;justify-content:center;align-items:center;font-family:Arial,sans-serif;color:var(--texto);background:linear-gradient(160deg,var(--azul),#061426)}
+.app{width:100%;max-width:560px}.topo{text-align:center;color:white;margin-bottom:12px}.marca{display:inline-block;background:var(--laranja);padding:7px 13px;border-radius:999px;font-weight:900;font-size:.82rem}.topo h1{font-size:1.42rem;margin:8px 0 0}.topo p{margin:6px 0 0;opacity:.9}
+.card{background:white;border-radius:22px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.16)}.faixa{background:linear-gradient(90deg,var(--azul2),var(--azul));color:white;padding:14px 18px;display:flex;justify-content:space-between;font-weight:800}.faixa span:last-child{background:rgba(255,255,255,.14);padding:5px 9px;border-radius:999px;font-size:.78rem}
+.conteudo{padding:20px 17px}.tela{display:none}.tela.ativa{display:block}.bloqueio{text-align:center}.cadeado{width:76px;height:76px;margin:0 auto 12px;border-radius:50%;background:#eef4fb;display:flex;align-items:center;justify-content:center;font-size:2.2rem}
+.campo{text-align:left;margin-bottom:12px}.campo label{display:block;margin-bottom:6px;font-weight:800;color:var(--azul)}.campo input{width:100%;padding:14px;border:2px solid #dbe4ee;border-radius:13px;font-size:1rem}
+.aviso{background:#fff8d9;border:1px solid #f0d56a;color:#5f4a00;border-radius:12px;padding:11px;font-size:.86rem;line-height:1.4;text-align:left;margin-bottom:14px}.banca{display:inline-block;background:#fff0e4;color:#b8560d;border:1px solid #f2b27d;border-radius:10px;padding:7px 10px;margin-bottom:13px;font-size:.86rem;font-weight:900}
+.enunciado{font-size:1rem;line-height:1.55;font-weight:700}.itens{background:#f7f9fc;border-radius:14px;padding:13px;margin:12px 0 16px;line-height:1.52;font-weight:700}
+.alternativas{display:grid;gap:11px}.alternativa{width:100%;border:2px solid #dbe4ee;background:#f9fbfd;border-radius:15px;padding:14px;display:flex;gap:11px;text-align:left;font-size:.98rem;line-height:1.4;font-weight:700}.letra{width:32px;height:32px;min-width:32px;border-radius:50%;background:var(--azul);color:white;display:flex;align-items:center;justify-content:center;font-weight:900}.selecionada{border-color:var(--azul2);background:#edf4ff}.correta{border-color:var(--verde);background:#e9f8f0}.errada{border-color:var(--vermelho);background:#fff0f0}
+.acoes{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}button.acao,a.acao{flex:1;min-width:140px;border:none;border-radius:14px;padding:14px 12px;font-size:1rem;font-weight:900;text-align:center;text-decoration:none}.confirmar{background:var(--amarelo);color:var(--azul)}.confirmar:disabled{opacity:.45}.secundario{background:#e8eef5;color:var(--azul)}.whatsapp{background:#25d366;color:white}
+.resultado{text-align:center;border-radius:18px;padding:20px 15px;margin-bottom:16px}.resultado.acertou{background:#e9f8f0;border:2px solid var(--verde);color:#11653f}.resultado.errou{background:#fff0f0;border:2px solid var(--vermelho);color:#9b2525}.icone{font-size:3rem}.resumo,.bloco{background:var(--cinza);border-radius:14px;padding:14px;margin-bottom:12px;line-height:1.5}.gabarito{background:linear-gradient(90deg,#157a4b,var(--verde));color:white;border-radius:15px;padding:14px;text-align:center;font-weight:900;margin-bottom:16px}.macete{background:#fff8d9;border:1px solid #f0d56a;border-radius:14px;padding:14px;line-height:1.55;font-weight:800;color:#5f4a00}.rodape{text-align:center;color:white;font-size:.8rem;opacity:.8;margin-top:12px}
+</style>
+</head>
+<body>
+<main class="app">
+<header class="topo"><div class="marca">TREINAMENTO PESADO</div><h1>Curso de Contabilidade<br>Professor Moreira</h1><p>NBC TG 26 — Notas Explicativas</p></header>
+<section class="card">
+<div class="faixa"><span>Ordenação das notas</span><span>Questão 1 de 1</span></div>
+
+<div id="telaInicial" class="tela ativa"><div class="conteudo bloqueio">
+<div class="cadeado">🔒</div><h2>Acesso bloqueado</h2><p>Preencha corretamente seus dados para liberar a questão.</p>
+<div class="campo"><label for="nomeAluno">Nome completo</label><input id="nomeAluno" type="text" placeholder="Digite seu nome completo"></div>
+<div class="campo"><label for="whatsAluno">WhatsApp</label><input id="whatsAluno" type="tel" inputmode="numeric" placeholder="DDD + número" maxlength="13"></div>
+<div class="aviso">O resultado será enviado ao professor somente quando você tocar no botão “Enviar resultado” ao final.</div>
+<button id="btnLiberar" class="acao confirmar" disabled>LIBERAR QUESTÃO</button>
+</div></div>
+
+<div id="telaQuestao" class="tela"><div class="conteudo">
+<div class="banca">FGV — Auditor Fiscal — SEFAZ/MG — 2023</div>
+<div class="enunciado">De acordo com a NBC TG 26 (R5) — Apresentação das Demonstrações Contábeis, as notas explicativas devem ser apresentadas, tanto quanto seja praticável, de forma sistemática.<br><br>Em relação à ordenação ou ao agrupamento sistemático, analise os exemplos a seguir:</div>
+<div class="itens"><strong>I.</strong> Agrupar informações sobre contas mensuradas de forma semelhante, como os ativos mensurados ao valor justo.<br><br><strong>II.</strong> Dar destaque para as áreas de atividades que a entidade considera mais relevantes para a compreensão do seu desempenho financeiro e da posição financeira, como o agrupamento de informações sobre determinadas atividades operacionais.<br><br><strong>III.</strong> Seguir a ordem das contas das demonstrações do resultado e de outros resultados abrangentes e do balanço patrimonial, como declaração de conformidade com as normas, interpretações e comunicados e políticas contábeis significativas aplicadas.</div>
+<div class="enunciado">Os exemplos incluem o que se afirma em:</div>
+<div class="alternativas">
+<button class="alternativa" data-opcao="A"><span class="letra">A</span><span>I, somente.</span></button>
+<button class="alternativa" data-opcao="B"><span class="letra">B</span><span>I e II, somente.</span></button>
+<button class="alternativa" data-opcao="C"><span class="letra">C</span><span>I e III, somente.</span></button>
+<button class="alternativa" data-opcao="D"><span class="letra">D</span><span>II e III, somente.</span></button>
+<button class="alternativa" data-opcao="E"><span class="letra">E</span><span>I, II e III.</span></button>
+</div>
+<div class="acoes"><button id="btnConfirmar" class="acao confirmar" disabled>CONFIRMAR RESPOSTA</button></div>
+</div></div>
+
+<div id="telaFinal" class="tela"><div class="conteudo">
+<div id="caixaResultado" class="resultado"><div id="iconeResultado" class="icone"></div><h2 id="tituloResultado"></h2><p id="textoResultado"></p></div>
+<div class="resumo"><strong>Aluno:</strong> <span id="resNome"></span><br><strong>Resposta marcada:</strong> <span id="resMarcada"></span><br><strong>Gabarito correto:</strong> E — I, II e III.</div>
+<h2>Resolução Comentada</h2>
+<div class="gabarito">Gabarito: E — I, II e III</div>
+<div class="bloco"><strong>Afirmativa I — Correta:</strong><br>A NBC TG 26 permite agrupar informações sobre contas mensuradas de forma semelhante, como ativos mensurados ao valor justo.</div>
+<div class="bloco"><strong>Afirmativa II — Correta:</strong><br>A entidade pode destacar as áreas de atividades consideradas mais relevantes para a compreensão do desempenho e da posição financeira.</div>
+<div class="bloco"><strong>Afirmativa III — Correta:</strong><br>As notas também podem seguir a ordem das demonstrações contábeis, incluindo declaração de conformidade e políticas contábeis materiais.</div>
+<div class="bloco"><strong>Conclusão:</strong><br>As três afirmativas correspondem aos exemplos previstos no item 114 da NBC TG 26.</div>
+<div class="macete">CHAVE DA APROVAÇÃO:<br><br><strong>DAR</strong><br>D → Destacar assuntos relevantes.<br>A → Agrupar contas semelhantes.<br>R → Respeitar a ordem das demonstrações.</div>
+<div class="acoes"><a id="btnWhatsApp" class="acao whatsapp" href="#" target="_blank" rel="noopener">ENVIAR RESULTADO</a><button id="btnReiniciar" class="acao secundario">REINICIAR</button></div>
+</div></div>
+</section>
+<div class="rodape">Curso de Contabilidade Professor Moreira</div>
+</main>
+
+<script>
+const GABARITO='E', WHATSAPP_PROFESSOR='5561985323574';
+const telas=document.querySelectorAll('.tela'), alternativas=document.querySelectorAll('.alternativa');
+const nome=document.getElementById('nomeAluno'), whats=document.getElementById('whatsAluno');
+const btnLiberar=document.getElementById('btnLiberar'), btnConfirmar=document.getElementById('btnConfirmar'), btnWhatsApp=document.getElementById('btnWhatsApp');
+let selecionada=null;
+function mostrar(id){telas.forEach(t=>t.classList.remove('ativa'));document.getElementById(id).classList.add('ativa');window.scrollTo({top:0,behavior:'smooth'})}
+function nums(v){return v.replace(/\D/g,'')}
+function validar(){btnLiberar.disabled=!(nome.value.trim().length>=5 && nums(whats.value).length>=10)}
+nome.addEventListener('input',validar);whats.addEventListener('input',()=>{whats.value=nums(whats.value).slice(0,13);validar()});
+btnLiberar.addEventListener('click',()=>mostrar('telaQuestao'));
+alternativas.forEach(b=>b.addEventListener('click',()=>{alternativas.forEach(x=>x.classList.remove('selecionada'));b.classList.add('selecionada');selecionada=b.dataset.opcao;btnConfirmar.disabled=false}));
+btnConfirmar.addEventListener('click',()=>{
+ const acertou=selecionada===GABARITO;
+ alternativas.forEach(b=>{if(b.dataset.opcao===GABARITO)b.classList.add('correta');if(b.dataset.opcao===selecionada&&!acertou)b.classList.add('errada')});
+ const caixa=document.getElementById('caixaResultado');
+ caixa.className='resultado '+(acertou?'acertou':'errou');
+ document.getElementById('iconeResultado').textContent=acertou?'✅':'❌';
+ document.getElementById('tituloResultado').textContent=acertou?'PARABÉNS! VOCÊ ACERTOU!':'ATENÇÃO! VOCÊ ERROU.';
+ document.getElementById('textoResultado').textContent=acertou?'Você marcou a alternativa E, que está correta.':'Você marcou a alternativa '+selecionada+', mas o gabarito correto é a alternativa E.';
+ document.getElementById('resNome').textContent=nome.value.trim();document.getElementById('resMarcada').textContent=selecionada;
+ const msg='RESULTADO DA QUESTÃO — NBC TG 26\n\nAluno: '+nome.value.trim()+'\nWhatsApp do aluno: '+nums(whats.value)+'\nBanca: FGV — Auditor Fiscal — SEFAZ/MG — 2023\nTema: Ordenação das notas explicativas\nResposta marcada: '+selecionada+'\nGabarito: E\nResultado: '+(acertou?'ACERTOU ✅':'ERROU ❌');
+ btnWhatsApp.href='https://wa.me/'+WHATSAPP_PROFESSOR+'?text='+encodeURIComponent(msg);
+ mostrar('telaFinal');
+});
+document.getElementById('btnReiniciar').addEventListener('click',()=>location.reload());
+</script>
+</body>
+</html>
